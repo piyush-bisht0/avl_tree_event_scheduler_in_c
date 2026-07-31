@@ -1,1 +1,3 @@
-avl_tree
+bench
+conflict_check
+*.o
